@@ -564,7 +564,7 @@ const SITE = {
     /* 4 ------------------------------------------------------------ */
     { id: 'hotel', title: 'Hotel Information', blurb: 'Team hotel, meeting space, and what to know before you arrive.',
       content: [
-        { kind: 'hotel', name: 'JW Marriott Tampa Water Street', address: '510 Water Street, Tampa, FL 33602', phone: '(813) 221-4950', about: 'Official Big Ten team headquarters for bowl week. The {bowl} selected the JW Marriott for Nebraska; Oklahoma stays at the Grand Hyatt Tampa Bay. The hotel provides a hospitality suite for administration and a large meeting room for the player lounge.' },
+        { kind: 'hotel', name: 'JW Marriott Tampa Water Street', address: '510 Water Street, Tampa, FL 33602', phone: '(813) 221-4950', about: 'Official Big Ten team headquarters for bowl week. The {bowl} selected the JW Marriott for Nebraska; Oklahoma stays at the Grand Hyatt Tampa Bay. The hotel provides a large meeting room for the player lounge.' },
         { kind: 'heading', text: 'Hotel meeting space information' },
         { kind: 'blocks', blocks: [
           { type: 'text', wide: true, title: 'Meeting space', body: 'Team meetings, meals, the player lounge, and the Tuesday walk-thru all take place in the JW Marriott meeting space. Floor plans of all three meeting-space levels are on the Meeting Room Layouts page. Staff will be present on arrival to direct our group.\n\nBuses load and unload at the hotel for events during the week. Room assignments within the meeting space will be posted here once they are confirmed.' },
@@ -688,7 +688,7 @@ const SITE = {
     { id: 'hospitality', title: 'Hospitality Suite', blurb: 'VIP suite for the travel party. No players.',
       content: [
         { kind: 'blocks', blocks: [
-          { type: 'text', wide: true, title: 'VIP Hospitality Suite: no players', body: 'The JW Marriott provides a hospitality suite for our administration. It is for designated members of our travel party. Snacks and beverages are to be consumed only in the hospitality suite. The team is responsible for any food and beverage catering ordered from the hotel. Exact location and directions will be communicated directly.' },
+          { type: 'text', wide: true, title: 'VIP Hospitality Suite: no players', body: 'The JW Marriott provides a hospitality suite for our staff. It is for designated members of our travel party. Snacks and beverages are to be consumed only in the hospitality suite. The team is responsible for any food and beverage catering ordered from the hotel. Exact location and directions will be communicated directly.' },
           { type: 'hours', wide: true, title: 'Tentative hours of operation', rows: [['Sat, Dec 26', '9:00 PM – 2:00 AM'], ['Sun, Dec 27', '8:00 PM – 2:00 AM'], ['Mon, Dec 28', '8:00 PM – 1:00 AM'], ['Tue, Dec 29', '9:00 PM – 1:00 AM'], ['Wed, Dec 30', '9:00 PM – 12:00 AM']] }
         ] }
       ] },
@@ -703,10 +703,11 @@ const SITE = {
       ] },
 
     /* 8 ------------------------------------------------------------ */
-    { id: 'meeting-rooms', title: 'Meeting Room Layouts', blurb: 'Floor plans of the JW Marriott meeting space.',
+    { id: 'meeting-rooms', title: 'Meeting Room Layouts', blurb: 'Floor plans and the office work room at the JW Marriott.',
       content: [
         { kind: 'blocks', blocks: [
           { type: 'text', wide: true, title: 'Meeting room location', body: 'All team meetings, meals, the player lounge, and the Tuesday walk-thru are held in the JW Marriott Tampa Water Street meeting space. The floor plans below cover the 2nd, 3rd, and 4th floors. Room assignments for our offense and defense meetings, meal room, and player lounge will be added once confirmed.\n\nOn arrival day, buses drop off at the hotel for luggage pickup and room key pickup. Gridiron Gala guests reach the Tampa Marriott Water Street by the 3rd-floor skybridge.' },
+          { type: 'text', wide: true, title: 'Office work area', body: 'The office work room is in a room TBD at the JW Marriott. We will have copiers, printers, and computers available to work and watch film. The room can only be accessed with a key; talk to a member of football operations staff for access. All meeting rooms are also available to watch film after practice, upon arrival back at the hotel. Contact football operations with any technology requests or issues.' },
           fig('2nd Floor', 'meeting-room-layout-1', 'JW Marriott Tampa Water Street: Ybor Ballroom (I to V), H.B. Plant Ballroom (A to F), and the prefunction areas.'),
           fig('3rd Floor', 'meeting-room-layout-2', 'JW Marriott Tampa Water Street: Tampa Bay Ballroom (sections 1 to 9) and the Hillsborough, Manatee, Pasco, and Pinellas rooms.'),
           fig('4th Floor', 'meeting-room-layout-3', 'JW Marriott Tampa Water Street: Fowler, Edison, Franklin, Westshore, Gandy, Platt, and the boardrooms.')
@@ -740,13 +741,12 @@ const SITE = {
       ] },
 
     /* 10 ----------------------------------------------------------- */
-    { id: 'transportation', title: 'Transportation / Bus Travel', blurb: 'Team buses, rolling buses, the work room, and getting around.',
+    { id: 'transportation', title: 'Transportation / Bus Travel', blurb: 'Team buses, rolling buses, and getting around.',
       content: [
         { kind: 'heading', text: 'Transportation in {city}' },
         { kind: 'blocks', blocks: [
           { type: 'text', wide: true, title: 'Rolling buses', body: 'Shuttles roll from the team hotel every 30 minutes during player free time. Days and hours are listed below.' },
           { type: 'hours', wide: true, title: 'Player free-time shuttle hours', rows: [['Sat, Dec 26', '8:00 PM – 1:30 AM'], ['Sun, Dec 27', '8:30 PM – 12:30 AM'], ['Mon, Dec 28', '8:00 PM – 11:30 PM'], ['Tue, Dec 29', '6:30 PM – 10:30 PM']] },
-          { type: 'text', wide: true, title: 'Office work area', body: 'The office work room is in a room TBD at the JW Marriott. We will have copiers, printers, and computers available to work and watch film. The room can only be accessed with a key; talk to a member of football operations staff for access. All meeting rooms are also available to watch film after practice, upon arrival back at the hotel. Contact football operations with any technology requests or issues.' },
           { type: 'text', wide: true, title: 'Bus travel', body: 'The bowl’s exclusive team bus provider is Champion Coach. Buses 1 to 6 are the official team buses; Buses 7 and 8 serve staff, families, and the airport. Bus assignments are on Teamworks. An advance bus is used for support staff before practice and for coaches after practice to get back to the team hotel.\n\nOn gameday, there will also be additional buses for our official travel party that is not directly tied to game operations. Family buses leave the hotel at 10:00 AM, after the team, as shown on the gameday schedule.' },
           { type: 'callout', tone: 'alert', wide: true, title: 'Bus assignments', body: 'Bus assignments and any necessary information on travel to and from locations will be communicated on Teamworks.' }
         ] },
@@ -776,7 +776,7 @@ const SITE = {
       content: [
         { kind: 'blocks', blocks: [
           { type: 'facts', title: '{stadium}', rows: [['Address', '4201 N. Dale Mabry Highway, Tampa, FL 33607'], ['Kickoff', '12:00 PM ET · ESPN'], ['Gates open', '10:30 AM'], ['Parking lots open', '8:00 AM'], ['Surface / capacity', 'Natural grass · 65,000'], ['Nebraska locker room', 'Tunnel D (5/3 Bank Gate), southwest corner. Home locker room.'], ['Nebraska sideline', 'West sideline (home team)'], ['Nearest hospital', 'St. Joseph’s Hospital, one mile from the stadium']] },
-          { type: 'text', title: 'Ticketing information', body: 'All players receive six complimentary tickets for their guests, assigned in Teamworks as usual. All tickets are mobile: PDF tickets, printed copies, and screenshots are not valid for entry. Each ticket is scanned from the phone at the gate.\n\nFans should transfer each member of their travel party his or her individual ticket before arriving at the stadium. Mobile tickets cannot be transferred after they have been scanned and guests are inside the stadium. Additional tickets are $80, and Club seats are $170.\n\nPlayer tickets are distributed at the designated Will Call for each school, which must remain open until halftime. The main Will Call is in the South Plaza. Nebraska has a 16-seat sky suite; ask Ticketing for details.' },
+          { type: 'text', title: 'Ticketing information', body: 'All players receive six complimentary tickets for their guests, assigned in Teamworks as usual. All tickets are mobile: PDF tickets, printed copies, and screenshots are not valid for entry. Each ticket is scanned from the phone at the gate.\n\nFans should transfer each member of their travel party his or her individual ticket before arriving at the stadium. Mobile tickets cannot be transferred after they have been scanned and guests are inside the stadium. Additional tickets are $80, and Club seats are $170.\n\nPlayer tickets are distributed at the designated Will Call for each school, which must remain open until halftime. The main Will Call is in the South Plaza.' },
           { type: 'text', title: 'Stadium bag policy', body: 'Only small clutch bags no larger than 4.5 by 6.5 inches are permitted, and all guests pass through metal detectors. All food and beverage locations are cashless. Storage lockers are available to rent along Tom McEwen Blvd., southeast of the Suzuki Marine Gate. The stadium is smoke and tobacco free, including vapes and chewing tobacco.' },
           { type: 'text', title: 'Gameday rules for benches', body: 'Teams must use Gatorade cups, coolers, ice chests, squeeze bottles, and towels on all benches and in locker rooms. No other branded beverage containers are permitted on or near the team benches.' },
           fig('Raymond James Stadium', 'stadium-diagram', 'Raymond James Stadium, home of the ReliaQuest Bowl.'),
