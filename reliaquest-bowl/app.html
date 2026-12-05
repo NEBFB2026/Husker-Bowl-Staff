@@ -487,7 +487,7 @@ body[data-view="home"] .index .blurb{font-size:.88rem;line-height:1.3}
   body[data-view="home"] .index{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto);grid-auto-flow:column;column-gap:1.4rem}
   body[data-view="home"] .index li:nth-child(even) a{background:none}
   body[data-view="home"] .index li:nth-child(odd) a{background:none}
-  body[data-view="home"] .index li:nth-child(4n+1) a,body[data-view="home"] .index li:nth-child(4n+2) a{background:var(--shade)}
+  body[data-view="home"] .index li:nth-child(-n+7):nth-child(odd) a,body[data-view="home"] .index li:nth-child(n+8):nth-child(even) a{background:var(--shade)}
   body[data-view="home"] .index a{grid-template-columns:1fr;gap:.15rem}
 }
 @media(max-width:520px){
