@@ -467,6 +467,36 @@ img{max-width:100%;height:auto}
 .today .more{display:inline-block;margin-top:.9rem;font:700 .8rem var(--head);letter-spacing:.08em;text-transform:uppercase;color:var(--scarlet)}
 @media(max-width:520px){.today li{grid-template-columns:5.6rem 1fr}}
 
+/* HOME PAGE: compact hero + tighter list (home only) */
+body[data-view="home"] .cover{padding:1.5rem 0 1.3rem}
+body[data-view="home"] .cover .wrap{display:grid;grid-template-columns:1fr auto;grid-template-areas:"match bowl" "title bowl" "sub bowl";column-gap:1.4rem;align-items:center;text-align:left}
+body[data-view="home"] .matchup{grid-area:match;justify-content:flex-start;margin:0 0 .7rem;gap:.8rem}
+body[data-view="home"] .matchup .cover-n,body[data-view="home"] .matchup .m-opp{height:46px}
+body[data-view="home"] .matchup .vs{font-size:.9rem}
+body[data-view="home"] .cover h1{grid-area:title;gap:.15rem}
+body[data-view="home"] .cover .l1,body[data-view="home"] .cover .l3{font-size:clamp(.85rem,2.4vw,1.1rem)}
+body[data-view="home"] .cover .l3{display:none}
+body[data-view="home"] .cover .l2{font-size:clamp(1.9rem,6.4vw,3.2rem)}
+body[data-view="home"] .cover-sub{grid-area:sub;margin-top:.6rem;font-size:.72rem}
+body[data-view="home"] .cover-bowl{grid-area:bowl;height:104px;margin:0}
+body[data-view="home"] .index{margin-top:1rem}
+body[data-view="home"] .index a{padding:.7rem 1rem;gap:.8rem}
+body[data-view="home"] .index .nm{font-size:1.1rem}
+body[data-view="home"] .index .blurb{font-size:.88rem;line-height:1.3}
+@media(min-width:900px){
+  body[data-view="home"] .index{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto);grid-auto-flow:column;column-gap:1.4rem}
+  body[data-view="home"] .index li:nth-child(even) a{background:none}
+  body[data-view="home"] .index li:nth-child(odd) a{background:none}
+  body[data-view="home"] .index li:nth-child(4n+1) a,body[data-view="home"] .index li:nth-child(4n+2) a{background:var(--shade)}
+  body[data-view="home"] .index a{grid-template-columns:1fr;gap:.15rem}
+}
+@media(max-width:520px){
+  body[data-view="home"] .cover-bowl{height:72px}
+  body[data-view="home"] .cover-sub{letter-spacing:.06em;font-size:.68rem}
+  body[data-view="home"] .matchup .cover-n,body[data-view="home"] .matchup .m-opp{height:38px}
+  body[data-view="home"] .index a{min-height:0;padding:.6rem .8rem}
+}
+
 .weekthumb{display:block;width:100%;max-width:560px;margin:.4rem auto 1rem;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .weekthumb img{display:block;width:100%;height:auto}
 .pdfbtn{display:block;margin:1rem 0 .3rem;width:100%;max-width:420px;padding:1rem 1.2rem;font-size:1.05rem;letter-spacing:.1em;text-align:center;min-height:56px}
@@ -588,7 +618,6 @@ const SITE = {
         { kind: 'heading', text: 'Hotel meeting space information' },
         { kind: 'blocks', blocks: [
           { type: 'text', wide: true, title: 'Meeting space', body: 'Team meetings, meals, and the player lounge take place in the Grand Hyatt meeting space on the 1st and 2nd floors. Floor plans of both levels, with every room assignment, are on the Meeting Room Layouts page. Staff will be present on arrival to direct our group.\n\nBuses load and unload at the hotel for events during the week (bus pickup and drop-off is on the 1st floor).' },
-          { type: 'facts', title: 'Locations', rows: [['Room key pickup', '1st floor, Audubon Promenade, Saturday arrival'], ['Luggage pickup and drop-off', 'Location TBD'], ['Welcome meeting', 'Saturday 6:30 PM, Audubon B'], ['Swag party and dinner', 'Saturday 6:45 PM, Audubon A'], ['Walk-thru', 'Hotel, Tuesday 11:00 AM'], ['Meal room', 'Audubon A']] }
         ] },
         { kind: 'heading', text: 'Hotel things to know' },
         { kind: 'blocks', blocks: [
