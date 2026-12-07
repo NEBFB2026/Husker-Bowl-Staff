@@ -1,5 +1,5 @@
 /* Offline support. A new version number below makes phones pick up the update. */
-const CACHE = 'bowl-staff-reliaquest-20261207a';
+const CACHE = 'bowl-staff-reliaquest-20261207b';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
